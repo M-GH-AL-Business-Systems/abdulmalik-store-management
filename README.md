@@ -85,6 +85,7 @@ The repository is owned by `mghalaosimi-web`. Contributor access is managed in G
 
 ## Documentation
 
+- [Fourteen-axis technical study](docs/research/PROJECT_STUDY.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Domain model](docs/DOMAIN-MODEL.md)
 - [Security and data safety](docs/SECURITY.md)
